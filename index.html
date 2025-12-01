@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alcaldía de Tipitapa | Sitio Oficial</title>
+    <meta name="description"
+        content="Sitio oficial de la Alcaldía de Tipitapa. Noticias, proyectos y servicios para nuestra comunidad.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            corePlugins: {
+                preflight: false,
+            },
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2563eb',
+                        secondary: '#0f172a',
+                        accent: '#f59e0b',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Outfit', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="css/style.css?v=1.1">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="fixed top-0 left-0 w-full bg-white/95 backdrop-blur-sm shadow-sm z-50 py-4">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <a href="#" class="flex items-center gap-2 text-2xl font-extrabold text-secondary font-heading">
+                <img src="img/logo.png" alt="Escudo Tipitapa" class="h-[60px] w-auto object-contain">
+                <span>Alcaldía de Tipitapa</span>
+            </a>
+            <div class="hidden md:flex items-center gap-8">
+                <a href="#inicio"
+                    class="font-medium text-slate-700 hover:text-primary transition-colors active:text-primary">Inicio</a>
+                <a href="#noticias" class="font-medium text-slate-700 hover:text-primary transition-colors">Noticias</a>
+                <a href="#deportes" class="font-medium text-slate-700 hover:text-primary transition-colors">Deportes</a>
+                <a href="#cultura" class="font-medium text-slate-700 hover:text-primary transition-colors">Cultura</a>
+                <a href="#proyectos"
+                    class="font-medium text-slate-700 hover:text-primary transition-colors">Proyectos</a>
+                <a href="#servicios"
+                    class="font-medium text-slate-700 hover:text-primary transition-colors">Servicios</a>
+                <a href="#contacto"
+                    class="inline-block bg-primary text-white px-6 py-3 rounded-xl font-semibold border-2 border-primary hover:bg-blue-800 hover:border-blue-800 transition-all transform hover:-translate-y-0.5">Contacto</a>
+            </div>
+            <button class="md:hidden text-2xl text-secondary bg-transparent border-none cursor-pointer">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="inicio" class="relative h-screen min-h-[600px] flex items-center bg-cover bg-center bg-slate-900"
+        style="background-image: linear-gradient(rgba(15, 23, 42, 0.6), rgba(15, 23, 42, 0.6)), url('img/hero.png');">
+        <div class="container mx-auto px-6 relative z-10 max-w-4xl">
+            <span
+                class="inline-block bg-blue-600/10 text-primary px-4 py-2 rounded-full text-sm font-semibold mb-4">Bienvenidos
+                a Tipitapa</span>
+            <h1 class="text-5xl md:text-7xl font-extrabold text-white mb-6 leading-tight font-heading">Trabajando por el
+                <br> <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-500 to-blue-400">Bienestar de
+                    Todos</span>
+            </h1>
+            <p class="text-xl text-slate-200 mb-8 max-w-2xl">Bajo la administración de la Alcaldesa Marbely Aráuz
+                Pineda, construimos un municipio más próspero y moderno.</p>
+            <div class="flex gap-4">
+                <a href="#servicios"
+                    class="inline-block bg-primary text-white px-8 py-4 rounded-xl font-semibold border-2 border-solid border-primary hover:bg-blue-800 hover:border-blue-800 transition-all transform hover:-translate-y-1 shadow-lg shadow-blue-600/20">Trámites
+                    en Línea</a>
+                <a href="#proyectos"
+                    class="inline-block bg-transparent text-white px-8 py-4 rounded-xl font-semibold border-2 border-solid border-white hover:bg-white hover:text-primary transition-all transform hover:-translate-y-1">Ver
+                    Obras</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- News Section -->
+    <section id="noticias" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Noticias Recientes</h2>
+                <p class="section-subtitle">Entérate de las últimas gestiones y eventos en nuestro municipio.</p>
+            </div>
+            <div class="grid-3">
+                <article class="card news-card">
+                    <div class="card-image" style="background-color: #e2e8f0;">
+                        <i class="fa-solid fa-tree placeholder-icon"></i>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-date">Marzo 2025</span>
+                        <h3>Inauguración Árbol de la Vida</h3>
+                        <p>En conmemoración del 45 aniversario de la Cruzada Nacional de Alfabetización, inauguramos el
+                            Árbol de la Vida azul en la Rotonda San Benito.</p>
+                        <a href="#" class="read-more">Leer más <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <article class="card news-card">
+                    <div class="card-image" style="background-color: #e2e8f0;">
+                        <i class="fa-solid fa-user-tie placeholder-icon"></i>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-date">Marzo 2025</span>
+                        <h3>Nueva Administración Municipal</h3>
+                        <p>La compañera Marbely Aráuz Pineda asume el compromiso de continuar con el progreso y
+                            desarrollo de Tipitapa.</p>
+                        <a href="#" class="read-more">Leer más <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <article class="card news-card">
+                    <div class="card-image" style="background-color: #e2e8f0;">
+                        <i class="fa-solid fa-water placeholder-icon"></i>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-date">Reciente</span>
+                        <h3>Avances en Termales de Tipitapa</h3>
+                        <p>Continúan las obras de modernización en nuestro centro turístico, mejorando las instalaciones
+                            para visitantes locales y extranjeros.</p>
+                        <a href="#" class="read-more">Leer más <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sports Section -->
+    <section id="deportes" class="section bg-light">
+        <div class="container">
+            <div class="split-layout">
+                <div class="split-content">
+                    <span class="badge-outline">Deportes</span>
+                    <h2 class="section-title">Impulsando el Deporte Joven</h2>
+                    <p>Apoyamos activamente las ligas menores y el deporte amateur en todas sus disciplinas. ¡Tipitapa
+                        es cuna de campeones!</p>
+                    <ul class="feature-list">
+                        <li><i class="fa-solid fa-check-circle"></i> Ligas de Béisbol y Softbol</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Torneos de Fútbol Sala</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Escuelas Deportivas Municipales</li>
+                    </ul>
+                    <a href="#" class="btn-primary">Ver Actividades</a>
+                </div>
+                <div class="split-image">
+                    <div class="image-wrapper">
+                        <i class="fa-solid fa-baseball-bat-ball placeholder-icon-large"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Culture Section -->
+    <section id="cultura" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-extrabold text-secondary mb-4 font-heading">Nuestra Cultura y Tradiciones</h2>
+                <p class="text-lg text-slate-600 max-w-2xl mx-auto">Orgullosos de nuestra identidad, historia y
+                    gastronomía que nos hacen únicos.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Card 1 -->
+                <div
+                    class="group bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border border-slate-100">
+                    <div
+                        class="h-16 w-16 rounded-2xl bg-gradient-to-br from-violet-500 to-purple-600 flex items-center justify-center text-white text-2xl mb-6 shadow-lg shadow-purple-500/30 group-hover:scale-110 transition-transform duration-300">
+                        <i class="fa-solid fa-church"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-secondary mb-3 font-heading">Fiestas Patronales</h3>
+                    <p class="text-slate-600 leading-relaxed">En honor al Señor de Esquipulas (Enero). Peregrinaciones y
+                        fervor religioso que unen al pueblo.</p>
+                </div>
+                <!-- Card 2 -->
+                <div
+                    class="group bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border border-slate-100">
+                    <div
+                        class="h-16 w-16 rounded-2xl bg-gradient-to-br from-orange-500 to-red-600 flex items-center justify-center text-white text-2xl mb-6 shadow-lg shadow-orange-500/30 group-hover:scale-110 transition-transform duration-300">
+                        <i class="fa-solid fa-utensils"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-secondary mb-3 font-heading">Gastronomía Típica</h3>
+                    <p class="text-slate-600 leading-relaxed">El famoso "Pescado a la Tipitapa", un orgullo culinario de
+                        nuestra ciudad reconocido nacionalmente.</p>
+                </div>
+                <!-- Card 3 -->
+                <div
+                    class="group bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border border-slate-100">
+                    <div
+                        class="h-16 w-16 rounded-2xl bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center text-white text-2xl mb-6 shadow-lg shadow-emerald-500/30 group-hover:scale-110 transition-transform duration-300">
+                        <i class="fa-solid fa-masks-theater"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-secondary mb-3 font-heading">Casa de Cultura</h3>
+                    <p class="text-slate-600 leading-relaxed">Centro "Orlando Sovalbarro", promoviendo la danza, música
+                        y poesía local para las nuevas generaciones.</p>
+                </div>
+                <!-- Card 4 -->
+                <div
+                    class="group bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border border-slate-100">
+                    <div
+                        class="h-16 w-16 rounded-2xl bg-gradient-to-br from-pink-500 to-rose-600 flex items-center justify-center text-white text-2xl mb-6 shadow-lg shadow-pink-500/30 group-hover:scale-110 transition-transform duration-300">
+                        <i class="fa-solid fa-people-group"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-secondary mb-3 font-heading">Tradiciones Vivas</h3>
+                    <p class="text-slate-600 leading-relaxed">"La Judea" en Semana Santa y los tradicionales Sones de
+                        Toros que alegran nuestras calles.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="proyectos" class="py-20 bg-slate-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-extrabold text-secondary mb-4 font-heading">Obras de Progreso</h2>
+                <p class="text-lg text-slate-600 max-w-2xl mx-auto">Proyectos que transforman la vida de las familias
+                    tipitapeñas.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Project 1 -->
+                <div
+                    class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 border border-slate-200 flex flex-col">
+                    <div
+                        class="h-48 bg-gradient-to-r from-blue-600 to-blue-500 flex items-center justify-center text-white text-5xl">
+                        <i class="fa-solid fa-road"></i>
+                    </div>
+                    <div class="p-8 flex-grow">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-2xl font-bold text-secondary font-heading">Carretera Tipitapa - San Benito
+                            </h3>
+                            <span
+                                class="bg-blue-100 text-blue-700 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wide">En
+                                Ejecución</span>
+                        </div>
+                        <p class="text-slate-600 mb-6">Ampliación a 4 carriles y construcción de rotondas para mejorar
+                            el flujo vehicular y la seguridad.</p>
+                        <div class="w-full bg-slate-200 rounded-full h-3 mb-2">
+                            <div class="bg-blue-600 h-3 rounded-full" style="width: 90%"></div>
+                        </div>
+                        <p class="text-sm text-slate-500 font-medium text-right">90% Completado</p>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div
+                    class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 border border-slate-200 flex flex-col">
+                    <div
+                        class="h-48 bg-gradient-to-r from-emerald-600 to-teal-500 flex items-center justify-center text-white text-5xl">
+                        <i class="fa-solid fa-spa"></i>
+                    </div>
+                    <div class="p-8 flex-grow">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-2xl font-bold text-secondary font-heading">Centro Turístico Termales</h3>
+                            <span
+                                class="bg-emerald-100 text-emerald-700 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wide">Segunda
+                                Fase</span>
+                        </div>
+                        <p class="text-slate-600 mb-6">Remodelación integral, nuevas piscinas y áreas de sauna para el
+                            disfrute de las familias.</p>
+                        <div class="w-full bg-slate-200 rounded-full h-3 mb-2">
+                            <div class="bg-emerald-600 h-3 rounded-full" style="width: 75%"></div>
+                        </div>
+                        <p class="text-sm text-slate-500 font-medium text-right">75% Completado</p>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div
+                    class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 border border-slate-200 flex flex-col">
+                    <div
+                        class="h-48 bg-gradient-to-r from-amber-500 to-orange-500 flex items-center justify-center text-white text-5xl">
+                        <i class="fa-solid fa-tree"></i>
+                    </div>
+                    <div class="p-8 flex-grow">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-2xl font-bold text-secondary font-heading">Mejoramiento Parque Natural</h3>
+                            <span
+                                class="bg-green-100 text-green-700 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wide">Finalizado</span>
+                        </div>
+                        <p class="text-slate-600 mb-6">Rehabilitación de espacios verdes, juegos infantiles y áreas
+                            recreativas seguras.</p>
+                        <div class="w-full bg-slate-200 rounded-full h-3 mb-2">
+                            <div class="bg-green-600 h-3 rounded-full" style="width: 100%"></div>
+                        </div>
+                        <p class="text-sm text-slate-500 font-medium text-right">100% Completado</p>
+                    </div>
+                </div>
+                <!-- Project 4 -->
+                <div
+                    class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 border border-slate-200 flex flex-col">
+                    <div
+                        class="h-48 bg-gradient-to-r from-violet-600 to-purple-500 flex items-center justify-center text-white text-5xl">
+                        <i class="fa-solid fa-bridge"></i>
+                    </div>
+                    <div class="p-8 flex-grow">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-2xl font-bold text-secondary font-heading">Cajas Puentes y Drenaje</h3>
+                            <span
+                                class="bg-blue-100 text-blue-700 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wide">En
+                                Ejecución</span>
+                        </div>
+                        <p class="text-slate-600 mb-6">Mejoras en la infraestructura vial y sistemas de drenaje para
+                            evitar inundaciones en invierno.</p>
+                        <div class="w-full bg-slate-200 rounded-full h-3 mb-2">
+                            <div class="bg-violet-600 h-3 rounded-full" style="width: 80%"></div>
+                        </div>
+                        <p class="text-sm text-slate-500 font-medium text-right">80% Completado</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Services Section -->
+    <section id="servicios" class="section bg-dark">
+        <div class="container">
+            <div class="section-header text-white">
+                <h2 class="section-title">Servicios Municipales</h2>
+                <p class="section-subtitle">Tu alcaldía más cerca de ti.</p>
+            </div>
+            <div class="grid-4">
+                <a href="#" class="service-card">
+                    <i class="fa-solid fa-file-invoice-dollar"></i>
+                    <h3>Impuestos (IBI)</h3>
+                </a>
+                <a href="#" class="service-card">
+                    <i class="fa-solid fa-id-card"></i>
+                    <h3>Registro Civil</h3>
+                </a>
+                <a href="#" class="service-card">
+                    <i class="fa-solid fa-trash-can"></i>
+                    <h3>Tren de Aseo</h3>
+                </a>
+                <a href="#" class="service-card">
+                    <i class="fa-solid fa-building"></i>
+                    <h3>Catastro</h3>
+                </a>
+                <a href="#" class="service-card">
+                    <i class="fa-solid fa-helmet-safety"></i>
+                    <h3>Permisos Construcción</h3>
+                </a>
+                <a href="#" class="service-card">
+                    <i class="fa-solid fa-store"></i>
+                    <h3>Matrícula Negocios</h3>
+                </a>
+                <a href="#" class="service-card">
+                    <i class="fa-solid fa-leaf"></i>
+                    <h3>Medio Ambiente</h3>
+                </a>
+                <a href="#" class="service-card">
+                    <i class="fa-solid fa-lightbulb"></i>
+                    <h3>Alumbrado Público</h3>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contacto" class="bg-secondary text-slate-400 pt-20 border-t border-slate-800">
+        <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 pb-12">
+            <div class="footer-col">
+                <a href="#" class="flex items-center gap-2 text-2xl font-extrabold text-white font-heading mb-6">
+                    <div class="bg-white rounded-full p-1 h-[70px] w-[70px] flex items-center justify-center">
+                        <img src="img/logo.png" alt="Escudo Tipitapa" class="h-full w-full object-contain">
+                    </div>
+                    <span>Alcaldía de Tipitapa</span>
+                </a>
+                <p class="mb-6 leading-relaxed">Gobierno Municipal al servicio del pueblo.</p>
+                <div class="flex gap-4">
+                    <a href="https://www.facebook.com/alcaldiatipitapa" target="_blank"
+                        class="w-10 h-10 bg-slate-800 flex items-center justify-center rounded-full text-white transition-colors hover:bg-primary"><i
+                            class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"
+                        class="w-10 h-10 bg-slate-800 flex items-center justify-center rounded-full text-white transition-colors hover:bg-primary"><i
+                            class="fa-brands fa-twitter"></i></a>
+                    <a href="#"
+                        class="w-10 h-10 bg-slate-800 flex items-center justify-center rounded-full text-white transition-colors hover:bg-primary"><i
+                            class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4 class="text-white mb-6 text-lg font-heading">Enlaces Rápidos</h4>
+                <ul>
+                    <li class="mb-3"><a href="#inicio" class="hover:text-primary transition-colors">Inicio</a></li>
+                    <li class="mb-3"><a href="#noticias" class="hover:text-primary transition-colors">Noticias</a></li>
+                    <li class="mb-3"><a href="#deportes" class="hover:text-primary transition-colors">Deportes</a></li>
+                    <li class="mb-3"><a href="#cultura" class="hover:text-primary transition-colors">Cultura</a></li>
+                    <li class="mb-3"><a href="#proyectos" class="hover:text-primary transition-colors">Proyectos</a>
+                    </li>
+                    <li class="mb-3"><a href="#servicios" class="hover:text-primary transition-colors">Servicios</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 class="text-white mb-6 text-lg font-heading">Horarios</h4>
+                <ul>
+                    <li class="mb-3">Lunes - Viernes</li>
+                    <li class="mb-3">7:00 AM - 5:00 PM</li>
+                    <li class="mb-3">Sábados</li>
+                    <li class="mb-3">8:00 AM - 12:00 MD</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 class="text-white mb-6 text-lg font-heading">Contacto</h4>
+                <ul class="space-y-3">
+                    <li class="flex gap-4 items-start"><i class="fa-solid fa-location-dot text-primary mt-1"></i> 1a Av.
+                        Este, Tipitapa, Nicaragua</li>
+                    <li class="flex gap-4 items-start"><i class="fa-solid fa-phone text-primary mt-1"></i> +505
+                        2295-3200</li>
+                    <li class="flex gap-4 items-start"><i class="fa-solid fa-globe text-primary mt-1"></i>
+                        www.tipitapa.gob.ni</li>
+                </ul>
+            </div>
+        </div>
+        <div class="bg-slate-950 py-6 text-center text-sm">
+            <p>&copy; 2025 Alcaldía de Tipitapa. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
